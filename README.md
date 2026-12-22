@@ -152,8 +152,8 @@ Perangkat lunak dan kebutuhan yang diperlukan:
 
 1. Clone repository dari GitHub:
    ```bash
-   git clone https://github.com/levydanendra775/2305101032_7B_BimbelPay.git
-   ```
+[   git clone https://github.com/levydanendra775/2305101032_7B_BimbelPay.git
+](https://github.com/varidfir/Projoct-UAS-BimbelPay.git)   ```
 2. Buka **Android Studio**.
 3. Pilih **Open** dan arahkan ke folder repository proyek yang telah diunduh.
 4. Tunggu proses **Gradle Sync** sampai selesai.
