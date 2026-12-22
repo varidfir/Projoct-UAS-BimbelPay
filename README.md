@@ -1,206 +1,146 @@
-# Pengumpulan UAS Pemrograman Bergerak
+# BimbelPay
 
 ## Identitas Mahasiswa
 
-| Keterangan | Identitas            |
-| :--- |:---------------------|
-| **Nama** | Varid Firmansyah     |
-| **NIM** | 2305101020            |
-| **Kelas** | 7B                   |
-| **Program Studi** | Teknik Informatika   |
-| **Mata Kuliah** | Pemrograman Bergerak |
-| **Tahun Akademik** | 2026/2027            |
+- Nama: Varid Firmansyah
+- NIM: 2305101020
+- Kelas: 7B
+- Program Studi: Teknik Informatika
+- Mata Kuliah: Pemrograman Mobile
+- Tahun Akademik: 2026/2027
 
-## Deskripsi
+## Deskripsi Proyek
 
-Repository ini berisi *source code*, dokumentasi, dan hasil implementasi aplikasi mobile untuk pengerjaan Ujian Akhir Semester (UAS) mata kuliah Pemrograman Bergerak.
+BimbelPay adalah aplikasi Android untuk mengelola data siswa dan pencatatan pembayaran bimbingan belajar.
 
-Aplikasi yang dikembangkan bernama **BimbelPay** – Aplikasi Pengelolaan Data Siswa dan Pembayaran Bimbingan Belajar. Aplikasi Android ini dirancang khusus untuk membantu pengelola bimbingan belajar dalam mengelola data siswa serta pencatatan transaksi pembayaran iuran atau kursus bimbingan belajar secara digital, terstruktur, dan efisien.
+Permasalahan yang ingin diselesaikan adalah pencatatan data siswa dan pembayaran yang masih dilakukan secara manual sehingga sulit untuk dicari, diperbarui, dan dipantau. Aplikasi ini menyediakan pencatatan digital yang terstruktur untuk membantu pengelola bimbingan belajar mengelola informasi siswa, status pembayaran, statistik, dan kuitansi secara lebih efisien.
 
-Aplikasi ini dikembangkan menggunakan Android Studio dengan bahasa pemrograman Kotlin dan antarmuka XML berstandar Material Design 3. Penyimpanan data menggunakan **Room Database (SQLite)** sehingga seluruh data siswa dan transaksi pembayaran dapat dikelola secara lokal pada perangkat dengan aman dan andal.
+Tujuan pengembangan aplikasi adalah menyediakan aplikasi mobile yang mudah digunakan, menyimpan data secara lokal, dan membantu proses pengelolaan operasional bimbingan belajar tanpa bergantung pada backend atau koneksi internet.
 
----
+## Fitur Aplikasi
 
-## Deskripsi Pengerjaan UAS
-
-Pada pengerjaan UAS Pemrograman Bergerak ini, dikembangkan aplikasi Android bernama **BimbelPay**. Aplikasi ini memiliki fungsi utama untuk membantu mempermudah manajemen operasional bimbingan belajar.
-
-Pengguna dapat menambahkan data siswa baru (nama, jenjang, mata pelajaran, nomor telepon, alamat), mencatat transaksi pembayaran bulanan (jumlah bayar, tanggal, status lunas/belum bayar), melihat statistik keuangan secara *real-time*, serta menghasilkan kuitansi digital pembayaran secara otomatis.
-
-Data aplikasi disimpan menggunakan database Room (SQLite) dengan pemrosesan asynchronous menggunakan Kotlin Coroutines agar performa aplikasi tetap responsif.
-
-Tampilan antarmuka dirancang modern dengan kombinasi warna yang bersih, card view yang interaktif, serta navigasi yang intuitif dan mudah digunakan.
-
----
+1. Manajemen data siswa, termasuk tambah, lihat, ubah, hapus, pencarian, dan detail siswa.
+2. Manajemen pembayaran, termasuk tambah, lihat, ubah, hapus, dan pemantauan status Lunas atau Belum Bayar.
+3. Dashboard untuk menampilkan ringkasan statistik siswa dan pembayaran.
+4. Pembuatan dan penampilan kuitansi digital.
+5. Penyimpanan preferensi aplikasi secara lokal.
+6. Penyimpanan seluruh data siswa dan pembayaran menggunakan Room Database.
 
 ## Teknologi yang Digunakan
 
-| Teknologi | Keterangan |
-| :--- | :--- |
-| **Bahasa Pemrograman** | Kotlin |
-| **Layout Antarmuka** | XML (Material Components 3) |
-| **Framework** | Android SDK, AndroidX, Kotlin Coroutines |
-| **IDE** | Android Studio |
-| **Database** | Room Database (SQLite) |
-| **Komponen Antarmuka** | Material Design 3, RecyclerView, CardView, ConstraintLayout |
-| **Penyimpanan Lokal** | SharedPreferences / BimbelPreferences |
-| **Manajemen Versi** | Git dan GitHub |
+### Mobile
 
----
+- Bahasa Pemrograman: Kotlin
+- Framework: Android SDK dan AndroidX
+- Tools: Android Studio, Gradle Kotlin DSL
 
-## Fitur yang Diimplementasikan
+### Backend (Jika ada)
 
-1. **Manajemen Data Siswa**
-   - Menambahkan siswa baru dengan informasi lengkap.
-   - Melihat daftar seluruh siswa terdaftar menggunakan `RecyclerView`.
-   - Mengubah (*Edit*) dan Menghapus (*Delete*) data siswa.
-   - Pencarian dan detail informasi siswa.
+- Backend/API: Tidak digunakan
+- Keterangan: Seluruh proses aplikasi dijalankan pada perangkat Android.
 
-2. **Pencatatan & Manajemen Pembayaran**
-   - Mencatat transaksi pembayaran bimbel.
-   - Menandai dan memantau status pembayaran (Lunas / Belum Bayar).
-   - Filter daftar pembayaran berdasarkan status atau siswa.
-   - Edit dan hapus catatan pembayaran.
+### Database (Jika ada)
 
-3. **Dashboard & Statistik Keuangan**
-   - Menampilkan ringkasan data statistik penting seperti total siswa aktif, total pembayaran terkumpul, dan status pembayaran.
+- DBMS: SQLite melalui Room Database
+- Nama Database: Database lokal aplikasi
 
-4. **Kuitansi Digital**
-   - Menghasilkan dan menampilkan bukti / kuitansi pembayaran secara digital dan terstruktur.
+## Arsitektur Aplikasi
 
-5. **Pengaturan Aplikasi**
-   - Pengaturan preferensi dan informasi aplikasi lokal.
+BimbelPay menggunakan arsitektur aplikasi mobile lokal tanpa backend/API. Antarmuka pengguna dibangun dengan Activity dan XML, kemudian berinteraksi dengan DAO Room untuk melakukan operasi data.
 
-6. **Penyimpanan Offline**
-   - Menyimpan seluruh data siswa dan transaksi secara lokal menggunakan Room Database (SQLite).
-
----
-
-## Struktur Folder
-
-Struktur utama proyek Android Studio:
+Alur aplikasi adalah sebagai berikut:
 
 ```text
-2305101032_7B_BimbelPay/
-│
-├── app/
-│   ├── src/
-│   │   └── main/
-│   │       ├── java/
-│   │       │   └── com/example/bimbelpay/
-│   │       │       ├── AppDatabase.kt
-│   │       │       ├── BimbelPreferences.kt
-│   │       │       ├── DetailPembayaranActivity.kt
-│   │       │       ├── DetailSiswaActivity.kt
-│   │       │       ├── EditPembayaranActivity.kt
-│   │       │       ├── EditSiswaActivity.kt
-│   │       │       ├── KuitansiActivity.kt
-│   │       │       ├── MainActivity.kt
-│   │       │       ├── Pembayaran.kt
-│   │       │       ├── PembayaranActivity.kt
-│   │       │       ├── PembayaranAdapter.kt
-│   │       │       ├── PembayaranDao.kt
-│   │       │       ├── PembayaranEntity.kt
-│   │       │       ├── PengaturanActivity.kt
-│   │       │       ├── SiswaActivity.kt
-│   │       │       ├── SiswaAdapter.kt
-│   │       │       ├── SiswaDao.kt
-│   │       │       ├── SiswaEntity.kt
-│   │       │       ├── TambahPembayaranActivity.kt
-│   │       │       └── TambahSiswaActivity.kt
-│   │       │
-│   │       ├── res/
-│   │       │   ├── anim/
-│   │       │   ├── drawable/
-│   │       │   ├── layout/
-│   │       │   ├── mipmap/
-│   │       │   └── values/
-│   │       │
-│   │       └── AndroidManifest.xml
-│   │
-│   └── build.gradle.kts
-│
-├── gradle/
-├── build.gradle.kts
-├── settings.gradle.kts
-├── gradlew
-├── gradlew.bat
-├── screenshots/
-│   ├── dashboard.png
-│   ├── daftar_siswa.png
-│   ├── pembayaran.png
-│   └── kuitansi.png
-│
-└── README.md
+Antarmuka (Activity/XML)
+        |
+        v
+DAO Room / BimbelPreferences
+        |
+        v
+Room Database (SQLite) / SharedPreferences
 ```
 
----
+Data siswa dan pembayaran disimpan di Room Database lokal pada perangkat. Preferensi aplikasi disimpan melalui `SharedPreferences`. Karena tidak terdapat backend, aplikasi tidak memerlukan koneksi internet untuk mengakses atau mengubah data setelah proses instalasi.
+
+## Struktur Repository
+
+```text
+Projoct-UAS-BimbelPay/
+├── app/
+│   ├── src/main/
+│   │   ├── java/com/example/bimbelpay/
+│   │   │   ├── AppDatabase.kt         # Konfigurasi Room Database
+│   │   │   ├── BimbelPreferences.kt   # Penyimpanan preferensi lokal
+│   │   │   ├── MainActivity.kt        # Halaman dashboard utama
+│   │   │   ├── SiswaActivity.kt       # Daftar dan pencarian siswa
+│   │   │   ├── PembayaranActivity.kt  # Daftar dan status pembayaran
+│   │   │   ├── KuitansiActivity.kt    # Tampilan kuitansi digital
+│   │   │   ├── *Dao.kt                # Operasi data Room
+│   │   │   ├── *Entity.kt             # Struktur tabel Room
+│   │   │   └── *Activity.kt           # Halaman fitur aplikasi
+│   │   ├── res/                       # Layout, drawable, nilai, dan sumber UI
+│   │   └── AndroidManifest.xml        # Konfigurasi aplikasi Android
+│   └── build.gradle.kts               # Dependensi dan konfigurasi module app
+├── gradle/                            # Konfigurasi Gradle dan version catalog
+├── build.gradle.kts                   # Konfigurasi plugin proyek
+├── settings.gradle.kts                # Nama proyek dan module
+├── gradlew                            # Gradle Wrapper untuk Linux/macOS
+├── gradlew.bat                        # Gradle Wrapper untuk Windows
+└── README.md                          # Dokumentasi proyek
+```
 
 ## Persyaratan Menjalankan Aplikasi
 
-Perangkat lunak dan kebutuhan yang diperlukan:
-- **Android Studio** (Ladybug / Jellyfish / Hedgehog atau versi terbaru).
-- **Android SDK** (Compile SDK 37, Min SDK 24, Target SDK 37).
-- **JDK** (JDK 11 atau versi yang sesuai dengan konfigurasi Gradle proyek).
-- **Perangkat Android** (fisik dengan USB Debugging aktif) atau **Android Emulator**.
-- Sistem operasi Windows, Linux, atau macOS.
-- Koneksi internet untuk proses awal sinkronisasi Gradle dan pengunduhan dependensi.
-
----
+- Android Studio dengan dukungan Gradle terbaru.
+- Android SDK API 37.
+- JDK 11.
+- Perangkat Android dengan USB Debugging aktif atau Android Emulator.
+- Koneksi internet untuk sinkronisasi Gradle dan pengunduhan dependensi pertama kali.
 
 ## Cara Menjalankan Aplikasi
 
-1. Clone repository dari GitHub:
+1. Clone repository:
+
    ```bash
-   git clone https://github.com/levydanendra775/2305101032_7B_BimbelPay.git
+   git clone https://github.com/varidfir/Projoct-UAS-BimbelPay.git
    ```
-2. Buka **Android Studio**.
-3. Pilih **Open** dan arahkan ke folder repository proyek yang telah diunduh.
-4. Tunggu proses **Gradle Sync** sampai selesai.
-5. Pastikan Android SDK dan dependensi proyek sudah tersedia.
-6. Hubungkan perangkat Android melalui USB Debugging atau jalankan Android Emulator.
-7. Pilih perangkat pada daftar device Android Studio.
-8. Klik tombol **Run** (ikon Play hijau) untuk membangun dan menjalankan aplikasi.
-9. Tunggu proses instalasi hingga aplikasi **BimbelPay** terbuka pada perangkat.
 
----
+2. Buka folder `Projoct-UAS-BimbelPay` melalui Android Studio.
+3. Tunggu proses **Gradle Sync** selesai.
+4. Pastikan Android SDK dan dependensi proyek tersedia.
+5. Hubungkan perangkat Android melalui USB Debugging atau jalankan Android Emulator.
+6. Pilih perangkat pada daftar perangkat Android Studio.
+7. Klik **Run** untuk membangun dan menjalankan aplikasi.
 
-## Screenshot Hasil Implementasi
+## Konfigurasi Database
 
-Dokumentasi screenshot hasil implementasi aplikasi disimpan pada folder:
-`screenshots/`
+Aplikasi menggunakan Room Database (SQLite) lokal, sehingga tidak memerlukan pembuatan database eksternal atau import file `database.sql`.
 
-Screenshot yang didokumentasikan meliputi:
-- Halaman Dashboard utama aplikasi BimbelPay.
-- Halaman Manajemen Data Siswa.
-- Halaman Pencatatan & Status Pembayaran.
-- Halaman Kuitansi Digital.
+1. Pastikan dependensi Room Database tersedia pada `app/build.gradle.kts`.
+2. Jalankan **Gradle Sync** pada Android Studio.
+3. Buka aplikasi pada perangkat atau emulator.
+4. Room Database akan dibuat secara otomatis pada penyimpanan internal aplikasi saat pertama kali digunakan.
 
----
+Konfigurasi database terdapat pada `AppDatabase.kt`, sedangkan struktur tabel didefinisikan pada `SiswaEntity.kt` dan `PembayaranEntity.kt`.
 
 ## File APK
 
-File APK hasil build aplikasi dapat ditemukan pada direktori:
-`app/build/outputs/apk/debug/app-debug.apk`
+File APK debug dapat dibuat melalui Android Studio:
 
-Untuk menghasilkan APK melalui Android Studio:
 1. Buka menu **Build**.
 2. Pilih **Build Bundle(s) / APK(s)**.
-3. Klik **Build APK(s)**.
-4. Tunggu proses build selesai.
-5. Klik **Locate** untuk membuka lokasi file APK.
+3. Pilih **Build APK(s)**.
+4. Setelah proses selesai, pilih **Locate** untuk membuka lokasi APK.
 
----
+Lokasi APK debug:
+
+```text
+app/build/outputs/apk/debug/app-debug.apk
+```
 
 ## Referensi
 
-- [Android Developers – Android SDK](https://developer.android.com)
-- [Android Developers – Room Database (SQLite)](https://developer.android.com/training/data-storage/room)
-- [Android Developers – RecyclerView & Material Design](https://developer.android.com/reference/androidx/recyclerview/widget/RecyclerView)
-- [Android Developers – Kotlin Coroutines](https://developer.android.com/kotlin/coroutines)
-
----
-
-**Nama Aplikasi:** BimbelPay – Pengelolaan Data Siswa dan Pembayaran Bimbingan Belajar  
-**Platform:** Android  
-**Mata Kuliah:** Pemrograman Bergerak  
+- [Android Developers](https://developer.android.com/)
+- [Room Database](https://developer.android.com/training/data-storage/room)
+- [Material Design 3](https://m3.material.io/)
+- [Kotlin Coroutines](https://developer.android.com/kotlin/coroutines)
