@@ -26,6 +26,10 @@ Tujuan pengembangan aplikasi adalah menyediakan aplikasi mobile yang mudah digun
 5. Penyimpanan preferensi aplikasi secara lokal.
 6. Penyimpanan seluruh data siswa dan pembayaran menggunakan Room Database.
 
+## Screenshot Hasil Implementasi
+
+Dokumentasi tampilan aplikasi disimpan pada folder: [Screenshot](https://github.com/varidfir/Projoct-UAS-BimbelPay/tree/main/Screenshot)
+
 ## Teknologi yang Digunakan
 
 ### Mobile
@@ -86,6 +90,7 @@ Projoct-UAS-BimbelPay/
 ├── settings.gradle.kts                # Nama proyek dan module
 ├── gradlew                            # Gradle Wrapper untuk Linux/macOS
 ├── gradlew.bat                        # Gradle Wrapper untuk Windows
+├── Screenshot/                        # Screenshot hasil implementasi aplikasi
 └── README.md                          # Dokumentasi proyek
 ```
 
