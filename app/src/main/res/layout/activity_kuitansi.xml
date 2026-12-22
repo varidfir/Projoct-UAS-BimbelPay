@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F3FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="20dp">
+
+            <TextView
+                android:id="@+id/btnBack"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="#EAE1FA"
+                android:gravity="center"
+                android:text="‹"
+                android:textColor="#6B35C5"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:text="Pratinjau Kuitansi"
+                android:textColor="#25213A"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Kartu Kuitansi -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFFFF"
+            android:elevation="4dp"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <!-- Identitas Bimbel -->
+            <TextView
+                android:id="@+id/tvNamaBimbelKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="BIMBELPAY"
+                android:textColor="#6B35C5"
+                android:textSize="23sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvSloganBimbelKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:text="BUKTI PEMBAYARAN BIMBINGAN BELAJAR"
+                android:textColor="#777386"
+                android:textSize="10sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="18dp"
+                android:background="#E9E5F0" />
+
+            <!-- Nomor Kuitansi -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="NOMOR KUITANSI"
+                android:textColor="#898596"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvNomorKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:text="BP-001"
+                android:textColor="#29243A"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="18dp"
+                android:layout_marginBottom="18dp"
+                android:background="#E9E5F0" />
+
+            <!-- Informasi Pembayaran -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="INFORMASI PEMBAYARAN"
+                android:textColor="#6B35C5"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <!-- Nama Siswa -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:text="Nama Siswa"
+                android:textColor="#898596"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvNamaSiswaKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="-"
+                android:textColor="#29243A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Kelas -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Kelas"
+                android:textColor="#898596"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvKelasKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="-"
+                android:textColor="#29243A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Periode -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Periode Pembayaran"
+                android:textColor="#898596"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvBulanKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="-"
+                android:textColor="#29243A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Tanggal -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Tanggal Pembayaran"
+                android:textColor="#898596"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvTanggalKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="-"
+                android:textColor="#29243A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <!-- Metode -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Metode Pembayaran"
+                android:textColor="#898596"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvMetodeKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="-"
+                android:textColor="#29243A"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="18dp"
+                android:background="#E9E5F0" />
+
+            <!-- Total Pembayaran -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="TOTAL PEMBAYARAN"
+                android:textColor="#898596"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvJumlahKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="center"
+                android:text="Rp0"
+                android:textColor="#6B35C5"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <!-- Status -->
+            <TextView
+                android:id="@+id/tvStatusKuitansi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="14dp"
+                android:background="#E6F6EC"
+                android:paddingStart="20dp"
+                android:paddingTop="8dp"
+                android:paddingEnd="20dp"
+                android:paddingBottom="8dp"
+                android:text="LUNAS"
+                android:textColor="#24834B"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:gravity="center"
+                android:text="Terima kasih telah melakukan pembayaran."
+                android:textColor="#898596"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/tvFooterBimbelKuitansi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:gravity="center"
+                android:text="Bukti pembayaran resmi BimbelPay"
+                android:textColor="#B0ACBA"
+                android:textSize="10sp" />
+
+        </LinearLayout>
+
+        <!-- Keterangan -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:gravity="center"
+            android:text="Pilih tindakan untuk kuitansi ini"
+            android:textColor="#777386"
+            android:textSize="13sp" />
+
+        <!-- Tombol Bagikan -->
+        <Button
+            android:id="@+id/btnBagikanKuitansi"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="14dp"
+            android:backgroundTint="#6B35C5"
+            android:text="Bagikan Kuitansi"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Tombol Unduh -->
+        <Button
+            android:id="@+id/btnUnduhKuitansi"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#EAE1FA"
+            android:text="Unduh PDF"
+            android:textAllCaps="false"
+            android:textColor="#6B35C5"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <!-- Tombol Print -->
+        <Button
+            android:id="@+id/btnPrintKuitansi"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#FFFFFF"
+            android:text="Print Kuitansi"
+            android:textAllCaps="false"
+            android:textColor="#6B35C5"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>
